@@ -1,0 +1,19 @@
+model,quantity,primary analysis,with the four trials
+deberta-v3-large,"spearman total, matched",0.683277695408528,0.6834707878685086
+deberta-v3-large,"H1 total, matched minus text_only",0.00846703669602289,0.008450675505736
+deberta-v3-large,"H1 total, matched minus unrelated",0.009279336308322667,0.009263274598079288
+deberta-v3-large,"H2 share correlation, matched",0.8891514059873953,0.8898528552627577
+deberta-v3-large,H2 shift error,0.07252928792857143,0.07235952126190476
+deberta-v3-large,H2 shift correlation,0.16070407616849872,0.16121275799779686
+modernbert-large,"spearman total, matched",0.6562941889228772,0.6564099225883004
+modernbert-large,"H1 total, matched minus text_only",0.003879715588215573,0.0038416207613958158
+modernbert-large,"H1 total, matched minus unrelated",0.005868935070053927,0.005845312441812818
+modernbert-large,"H2 share correlation, matched",0.8663177161643792,0.8663988755846689
+modernbert-large,H2 shift error,0.08001617723611112,0.07984641056944444
+modernbert-large,H2 shift correlation,0.11289110409825698,0.11358320485638856
+roberta-base,"spearman total, matched",0.694029371084036,0.6941691108526824
+roberta-base,"H1 total, matched minus text_only",0.005137754462495776,0.005123447199231056
+roberta-base,"H1 total, matched minus unrelated",0.007925980048745285,0.007909372872490572
+roberta-base,"H2 share correlation, matched",0.8904495040646221,0.890779938847231
+roberta-base,H2 shift error,0.07692765338888889,0.07675788672222222
+roberta-base,H2 shift correlation,0.1698980571970144,0.17090074734130395

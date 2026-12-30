@@ -1,0 +1,50 @@
+race:
+  dataset: ehovy/race
+  config: all
+  train_fraction: 0.10
+  subset_seed: 20261220
+  max_length: 512
+
+race_training:
+  weight_decay: 0.01
+  warmup_fraction: 0.06
+  effective_batch: 32
+  evals_per_epoch: 2
+  eval_batch: 32
+  grad_clip: 1.0
+  seed: 13
+  near_chance: 0.30
+  review_below: 0.40
+  accuracy_reviewed: []
+
+models:
+  deberta-v3-large: {checkpoint: microsoft/deberta-v3-large, learning_rate: 1.0e-5, epochs: 2, micro_batch: 4}
+  modernbert-large: {checkpoint: answerdotai/ModernBERT-large, learning_rate: 1.0e-5, epochs: 2, micro_batch: 8}
+  roberta-base: {checkpoint: FacebookAI/roberta-base, learning_rate: 2.0e-5, epochs: 3, micro_batch: 16}
+
+onestop:
+  min_readers: 5
+  min_fixating: 3
+  validation_articles_per_batch: 2
+  split_seed: 20261228
+  mismatch_seed: 13
+  swap_seed: 20261228
+  option_shuffle_seed: 20261228
+  reliability_splits: 100
+  reliability_seed: 20261228
+
+gaze:
+  targets: [total, probability, first_pass, when_fixated]
+  units: 256
+  learning_rates: [1.0e-3, 3.0e-4]
+  dropouts: [0.1, 0.3]
+  seeds: [0, 1, 2, 3, 4]
+  batch_cells: 16
+  max_epochs: 50
+  patience: 5
+
+statistics:
+  bootstrap_draws: 2000
+  bootstrap_seed: 20261228
+
+protocol_frozen: true

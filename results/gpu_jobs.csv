@@ -1,0 +1,15 @@
+launched_utc,job,model,state,metered_usd_before,metered_usd_after
+2026-12-28T22:15:03Z,stage1,roberta-base,completed,0.09,0.45
+2026-12-28T22:28:19Z,stage1,modernbert-large,completed,0.45,1.27
+2026-12-28T23:01:42Z,stage1,deberta-v3-large,completed,1.27,3.14
+2026-12-28T23:57:44Z,features,roberta-base,completed,3.14,3.16
+2026-12-29T00:04:17Z,gaze,roberta-base,completed,3.16,3.64
+2026-12-29T00:20:28Z,evaluation,roberta-base,failed,3.64,3.99
+2026-12-29T07:41:19Z,evaluation,roberta-base,completed,3.92,3.92
+2026-12-29T07:42:34Z,features,deberta-v3-large,completed,3.92,3.98
+2026-12-29T07:47:10Z,gaze,deberta-v3-large,completed,3.98,4.59
+2026-12-29T08:05:38Z,evaluation,deberta-v3-large,completed,4.59,4.7
+2026-12-29T08:10:46Z,features,modernbert-large,completed,4.78,4.81
+2026-12-29T08:15:00Z,gaze,modernbert-large,completed,4.81,5.77
+2026-12-29T08:39:05Z,evaluation,modernbert-large,completed,5.81,5.97
+2026-12-29T13:40:52Z,rescoring,modernbert-large,completed,5.98,6.16

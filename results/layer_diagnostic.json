@@ -1,0 +1,1040 @@
+{
+  "device": "cuda",
+  "env": {
+    "cuda": "12.8",
+    "gpu": "NVIDIA L40S",
+    "huggingface_hub": "2.8.0",
+    "kernels": "0.19.3",
+    "numpy": "2.5.5",
+    "platform": "Linux-4.19.0-gvisor-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "time_utc": "2026-12-29T13:41:05Z",
+    "torch": "2.10.0+cu128",
+    "transformers": "5.27.1"
+  },
+  "layers": {
+    "deberta-v3-large": {
+      "differences": {
+        "from fp32 to bf16": {
+          "cosine similarity of the gradients": 0.9968309028298048,
+          "gradients": 0.08223691733934846,
+          "last hidden states": 0.006739695642407025,
+          "option scores": 0.006318577099591494,
+          "worst hidden layer": [
+            "layer 17",
+            0.008690872585830484
+          ],
+          "worst parameter": [
+            "gradient classifier.bias",
+            8964.289575927174
+          ]
+        },
+        "repeated, bf16": {
+          "cosine similarity of the gradients": 0.999976298066385,
+          "gradients": 0.006886144147792251,
+          "last hidden states": 0.0,
+          "worst hidden layer": [
+            "layer 0",
+            0.0
+          ],
+          "worst parameter": [
+            "gradient deberta.encoder.layer.21.attention.self.key_proj.bias",
+            0.021061097709357803
+          ]
+        },
+        "repeated, fp32": {
+          "cosine similarity of the gradients": 0.9999999999997616,
+          "gradients": 6.906652591634908e-07,
+          "last hidden states": 0.0,
+          "worst hidden layer": [
+            "layer 0",
+            0.0
+          ],
+          "worst parameter": [
+            "gradient deberta.encoder.layer.0.attention.self.key_proj.bias",
+            2.0365014470227684e-06
+          ]
+        },
+        "replaced layers, bf16": {
+          "cosine similarity of the gradients": 0.9999764041402442,
+          "gradients": 0.0068696137387977705,
+          "last hidden states": 0.0,
+          "option scores": 0.0,
+          "worst hidden layer": [
+            "layer 0",
+            0.0
+          ],
+          "worst parameter": [
+            "gradient deberta.encoder.layer.21.attention.self.key_proj.bias",
+            0.0239928029341512
+          ]
+        },
+        "replaced layers, fp32": {
+          "cosine similarity of the gradients": 0.9999999999997428,
+          "gradients": 7.176409948893005e-07,
+          "last hidden states": 0.0,
+          "option scores": 0.0,
+          "worst hidden layer": [
+            "layer 0",
+            0.0
+          ],
+          "worst parameter": [
+            "gradient deberta.encoder.layer.23.attention.self.key_proj.bias",
+            8.571651873983297e-06
+          ]
+        }
+      },
+      "operations": {
+        "GeLU": {
+          "bf16": {
+            "backward": {
+              "between versions": 2.1470216453375113e-40,
+              "original": 1.119494627241294,
+              "replaced": 1.119494627241294,
+              "share of different values": 3.337860107421875e-06
+            },
+            "forward": {
+              "between versions": 0.0,
+              "original": 0.9491115973820219,
+              "replaced": 0.9491115973820219,
+              "share of different values": 0.0
+            }
+          },
+          "fp32": {
+            "backward": {
+              "between versions": 3.943544365595727,
+              "original": 3.010895761523966,
+              "replaced": 3.4091812528648706,
+              "share of different values": 0.11058712005615234
+            },
+            "forward": {
+              "between versions": 0.0,
+              "original": 1.9220094464179431,
+              "replaced": 1.9220094464179431,
+              "share of different values": 0.0
+            }
+          }
+        }
+      },
+      "option scores": {
+        "from fp32 to bf16": {
+          "choices changed": 0,
+          "largest difference": 0.1403512954711914,
+          "largest margin of a changed choice": null,
+          "median difference": 0.007277727127075195,
+          "median margin": 4.027132987976074,
+          "questions": 256
+        },
+        "replaced layers, bf16": {
+          "choices changed": 0,
+          "largest difference": 0.0,
+          "largest margin of a changed choice": null,
+          "median difference": 0.0,
+          "median margin": 4.01953125,
+          "questions": 256
+        },
+        "replaced layers, fp32": {
+          "choices changed": 0,
+          "largest difference": 0.0,
+          "largest margin of a changed choice": null,
+          "median difference": 0.0,
+          "median margin": 4.027132987976074,
+          "questions": 256
+        }
+      },
+      "replaced layers": {
+        "GeLU": "/__modal/volumes/vo-hZZ1Hmn7WGsQl7BKHChIkN/hf_cache/hub/kernels--kernels-community--activation/snapshots/ac1456bb9b6a4afaafda9e7813162f9a6b8fd762/build/torch-stable-abi210-cu128-x86_64-linux/layers.py"
+      },
+      "training questions": 12,
+      "verdict": {
+        "passed": true,
+        "share of the change from fp32 to bf16": {
+          "gradients, bf16": 0.08353442664260495,
+          "gradients, fp32": 8.726506514440151e-06,
+          "last hidden states, bf16": 0.0,
+          "last hidden states, fp32": 0.0,
+          "option scores, bf16": 0.0,
+          "option scores, fp32": 0.0
+        },
+        "violations": []
+      }
+    },
+    "modernbert-large": {
+      "differences": {
+        "from fp32 to bf16": {
+          "cosine similarity of the gradients": 0.7539431286366185,
+          "gradients": 1.1485119418039773,
+          "gradients of queries, keys and values": 1.0591638469080225,
+          "last hidden states": 0.02502392399189851,
+          "option scores": 0.11120609194040298,
+          "worst hidden layer": [
+            "layer 20",
+            0.05417475447467069
+          ],
+          "worst parameter": [
+            "gradient classifier.bias",
+            12296.07709623365
+          ]
+        },
+        "repeated, bf16": {
+          "cosine similarity of the gradients": 0.9999948185580833,
+          "gradients": 0.003240893575422266,
+          "gradients of queries, keys and values": 0.0034492229883930367,
+          "last hidden states": 0.0,
+          "worst hidden layer": [
+            "layer 0",
+            0.0
+          ],
+          "worst parameter": [
+            "gradient model.layers.1.attn_norm.weight",
+            0.013700065451502083
+          ]
+        },
+        "repeated, fp32": {
+          "cosine similarity of the gradients": 0.9999999999997882,
+          "gradients": 6.509518512042755e-07,
+          "gradients of queries, keys and values": 6.667331573748159e-07,
+          "last hidden states": 0.0,
+          "worst hidden layer": [
+            "layer 0",
+            0.0
+          ],
+          "worst parameter": [
+            "gradient model.layers.2.attn_norm.weight",
+            1.380708041500426e-06
+          ]
+        },
+        "replaced layers, bf16": {
+          "cosine similarity of the gradients": 0.5990121394207806,
+          "gradients": 1.043620676944916,
+          "gradients of queries, keys and values": 1.0245451140767543,
+          "last hidden states": 0.025064069113969866,
+          "option scores": 0.0948624536395073,
+          "worst hidden layer": [
+            "layer 20",
+            0.027994705394625098
+          ],
+          "worst parameter": [
+            "gradient classifier.bias",
+            2.630490696196135
+          ]
+        },
+        "replaced layers, fp32": {
+          "cosine similarity of the gradients": 0.9999990682789248,
+          "gradients": 0.0013674623239841649,
+          "gradients of queries, keys and values": 0.0014294000158519352,
+          "last hidden states": 3.854031800419397e-06,
+          "option scores": 6.300619133980945e-05,
+          "worst hidden layer": [
+            "layer 27",
+            5.396850615935011e-06
+          ],
+          "worst parameter": [
+            "gradient classifier.bias",
+            1.9698819209812286
+          ]
+        }
+      },
+      "operations": {
+        "GeLU": {
+          "bf16": {
+            "backward": {
+              "between versions": 2.1470216453375113e-40,
+              "original": 1.119494627241294,
+              "replaced": 1.119494627241294,
+              "share of different values": 3.337860107421875e-06
+            },
+            "forward": {
+              "between versions": 0.0,
+              "original": 0.9491115973820219,
+              "replaced": 0.9491115973820219,
+              "share of different values": 0.0
+            }
+          },
+          "fp32": {
+            "backward": {
+              "between versions": 3.943544365595727,
+              "original": 3.010895761523966,
+              "replaced": 3.4091812528648706,
+              "share of different values": 0.11058712005615234
+            },
+            "forward": {
+              "between versions": 0.0,
+              "original": 1.9220094464179431,
+              "replaced": 1.9220094464179431,
+              "share of different values": 0.0
+            }
+          }
+        },
+        "rotary_pos_emb": {
+          "bf16": {
+            "backward": {
+              "between versions": 1.9958013626574354,
+              "original": 1.9718463623522002,
+              "replaced": 0.9960517697662644,
+              "share of different values": 0.2196941375732422
+            },
+            "forward": {
+              "between versions": 1.8754576985657596,
+              "original": 0.9960571127971276,
+              "replaced": 0.9960571127971276,
+              "share of different values": 6.4373016357421875e-06
+            }
+          },
+          "fp32": {
+            "backward": {
+              "between versions": 1.9999999082525768,
+              "original": 1.9810302456699607,
+              "replaced": 1.961019536496841,
+              "share of different values": 0.1791367530822754
+            },
+            "forward": {
+              "between versions": 1.9999731872688684,
+              "original": 1.9755913352088967,
+              "replaced": 1.968611950382287,
+              "share of different values": 0.1788196563720703
+            }
+          }
+        }
+      },
+      "option scores": {
+        "from fp32 to bf16": {
+          "choices changed": 18,
+          "largest difference": 0.6205010414123535,
+          "largest margin of a changed choice": 0.1250019073486328,
+          "median difference": 0.03411293029785156,
+          "median margin": 0.26617568731307983,
+          "questions": 256
+        },
+        "replaced layers, bf16": {
+          "choices changed": 20,
+          "largest difference": 0.5625,
+          "largest margin of a changed choice": 0.21875,
+          "median difference": 0.03125,
+          "median margin": 0.25,
+          "questions": 256
+        },
+        "replaced layers, fp32": {
+          "choices changed": 0,
+          "largest difference": 0.0010080337524414062,
+          "largest margin of a changed choice": null,
+          "median difference": 3.814697265625e-06,
+          "median margin": 0.26617568731307983,
+          "questions": 256
+        }
+      },
+      "replaced layers": {
+        "GeLU": "/__modal/volumes/vo-hZZ1Hmn7WGsQl7BKHChIkN/hf_cache/hub/kernels--kernels-community--activation/snapshots/ac1456bb9b6a4afaafda9e7813162f9a6b8fd762/build/torch-stable-abi210-cu128-x86_64-linux/layers.py",
+        "rotary_pos_emb": "/__modal/volumes/vo-hZZ1Hmn7WGsQl7BKHChIkN/hf_cache/hub/kernels--kernels-community--rotary/snapshots/d20df5bc7f7b8160aa425d0a3df8fb90ecc1b8da/build/torch210-cu128-x86_64-linux/layers.py"
+      },
+      "training questions": 24,
+      "verdict": {
+        "passed": true,
+        "share of the change from fp32 to bf16": {
+          "gradients of queries, keys and values, bf16": 0.9673150354099327,
+          "gradients of queries, keys and values, fp32": 0.001349555142034662,
+          "gradients, bf16": 0.9086720293963092,
+          "gradients, fp32": 0.0011906383157290297,
+          "last hidden states, bf16": 1.0016042696614789,
+          "last hidden states, fp32": 0.0001540138869374419,
+          "option scores, bf16": 0.853032886816538,
+          "option scores, fp32": 0.0005665714012643787
+        },
+        "violations": []
+      }
+    },
+    "roberta-base": {
+      "differences": {
+        "from fp32 to bf16": {
+          "cosine similarity of the gradients": 0.9992037879504044,
+          "gradients": 0.04034177185593333,
+          "last hidden states": 0.011626725704061541,
+          "option scores": 0.013015560805797577,
+          "worst hidden layer": [
+            "layer 12",
+            0.011626725704061541
+          ],
+          "worst parameter": [
+            "gradient classifier.bias",
+            17971.44300936098
+          ]
+        },
+        "repeated, bf16": {
+          "cosine similarity of the gradients": 0.9999991110698436,
+          "gradients": 0.0013333646382097661,
+          "last hidden states": 0.0,
+          "worst hidden layer": [
+            "layer 0",
+            0.0
+          ],
+          "worst parameter": [
+            "gradient roberta.encoder.layer.0.attention.self.key.bias",
+            0.22721543920991535
+          ]
+        },
+        "repeated, fp32": {
+          "cosine similarity of the gradients": 0.9999999999999295,
+          "gradients": 3.7331829716979503e-07,
+          "last hidden states": 0.0,
+          "worst hidden layer": [
+            "layer 0",
+            0.0
+          ],
+          "worst parameter": [
+            "gradient roberta.encoder.layer.1.attention.self.key.bias",
+            0.252663524233415
+          ]
+        },
+        "replaced layers, bf16": {
+          "cosine similarity of the gradients": 0.9999991200405547,
+          "gradients": 0.0013266194360765666,
+          "last hidden states": 0.0,
+          "option scores": 0.0,
+          "worst hidden layer": [
+            "layer 0",
+            0.0
+          ],
+          "worst parameter": [
+            "gradient roberta.encoder.layer.0.attention.self.key.bias",
+            0.22720872467003236
+          ]
+        },
+        "replaced layers, fp32": {
+          "cosine similarity of the gradients": 0.9999999999995488,
+          "gradients": 9.486892221711906e-07,
+          "last hidden states": 0.0,
+          "option scores": 0.0,
+          "worst hidden layer": [
+            "layer 0",
+            0.0
+          ],
+          "worst parameter": [
+            "gradient roberta.encoder.layer.11.attention.self.key.bias",
+            0.49535325267732977
+          ]
+        }
+      },
+      "operations": {
+        "GeLU": {
+          "bf16": {
+            "backward": {
+              "between versions": 2.1470216453375113e-40,
+              "original": 1.119494627241294,
+              "replaced": 1.119494627241294,
+              "share of different values": 3.337860107421875e-06
+            },
+            "forward": {
+              "between versions": 0.0,
+              "original": 0.9491115973820219,
+              "replaced": 0.9491115973820219,
+              "share of different values": 0.0
+            }
+          },
+          "fp32": {
+            "backward": {
+              "between versions": 3.943544365595727,
+              "original": 3.010895761523966,
+              "replaced": 3.4091812528648706,
+              "share of different values": 0.11058712005615234
+            },
+            "forward": {
+              "between versions": 0.0,
+              "original": 1.9220094464179431,
+              "replaced": 1.9220094464179431,
+              "share of different values": 0.0
+            }
+          }
+        }
+      },
+      "option scores": {
+        "from fp32 to bf16": {
+          "choices changed": 3,
+          "largest difference": 0.12918692827224731,
+          "largest margin of a changed choice": 0.022346854209899902,
+          "median difference": 0.014665916562080383,
+          "median margin": 1.0146410465240479,
+          "questions": 256
+        },
+        "replaced layers, bf16": {
+          "choices changed": 0,
+          "largest difference": 0.0,
+          "largest margin of a changed choice": null,
+          "median difference": 0.0,
+          "median margin": 0.982421875,
+          "questions": 256
+        },
+        "replaced layers, fp32": {
+          "choices changed": 0,
+          "largest difference": 0.0,
+          "largest margin of a changed choice": null,
+          "median difference": 0.0,
+          "median margin": 1.0146410465240479,
+          "questions": 256
+        }
+      },
+      "replaced layers": {
+        "GeLU": "/__modal/volumes/vo-hZZ1Hmn7WGsQl7BKHChIkN/hf_cache/hub/kernels--kernels-community--activation/snapshots/ac1456bb9b6a4afaafda9e7813162f9a6b8fd762/build/torch-stable-abi210-cu128-x86_64-linux/layers.py"
+      },
+      "training questions": 44,
+      "verdict": {
+        "passed": true,
+        "share of the change from fp32 to bf16": {
+          "gradients, bf16": 0.032884510893922275,
+          "gradients, fp32": 2.3516300314203e-05,
+          "last hidden states, bf16": 0.0,
+          "last hidden states, fp32": 0.0,
+          "option scores, bf16": 0.0,
+          "option scores, fp32": 0.0
+        },
+        "violations": []
+      }
+    }
+  },
+  "limits": {
+    "models": {
+      "bf16": 3.0,
+      "fp32": 0.01
+    },
+    "operations": 16
+  },
+  "model": "modernbert-large",
+  "onestopqa": {
+    "affected before": 46,
+    "affected before and in the repetition": 46,
+    "affected items": [
+      {
+        "bf16 choice": "A",
+        "bf16 margin": 0.09106,
+        "fp32 choice": "A",
+        "fp32 margin": 0.01637,
+        "level": "Adv",
+        "original choice": "A",
+        "question_id": "3_6_1_q0"
+      },
+      {
+        "bf16 choice": "C",
+        "bf16 margin": 0.05469,
+        "fp32 choice": "B",
+        "fp32 margin": 0.0719,
+        "level": "Adv",
+        "original choice": "C",
+        "question_id": "3_2_1_q1"
+      },
+      {
+        "bf16 choice": "B",
+        "bf16 margin": 0.01562,
+        "fp32 choice": "B",
+        "fp32 margin": 0.29607,
+        "level": "Adv",
+        "original choice": "B",
+        "question_id": "3_2_3_q1"
+      },
+      {
+        "bf16 choice": "B",
+        "bf16 margin": 0.03125,
+        "fp32 choice": "A",
+        "fp32 margin": 0.1096,
+        "level": "Ele",
+        "original choice": "B",
+        "question_id": "3_2_4_q0"
+      },
+      {
+        "bf16 choice": "A",
+        "bf16 margin": 0.04688,
+        "fp32 choice": "A",
+        "fp32 margin": 0.17509,
+        "level": "Adv",
+        "original choice": "A",
+        "question_id": "2_1_1_q1"
+      },
+      {
+        "bf16 choice": "D",
+        "bf16 margin": 0.04688,
+        "fp32 choice": "C",
+        "fp32 margin": 0.01881,
+        "level": "Adv",
+        "original choice": "D",
+        "question_id": "2_1_2_q1"
+      },
+      {
+        "bf16 choice": "B",
+        "bf16 margin": 0.03125,
+        "fp32 choice": "B",
+        "fp32 margin": 0.0722,
+        "level": "Ele",
+        "original choice": "B",
+        "question_id": "2_1_4_q0"
+      },
+      {
+        "bf16 choice": "A",
+        "bf16 margin": 0.0,
+        "fp32 choice": "B",
+        "fp32 margin": 0.00366,
+        "level": "Ele",
+        "original choice": "A",
+        "question_id": "2_1_4_q1"
+      },
+      {
+        "bf16 choice": "C",
+        "bf16 margin": 0.09375,
+        "fp32 choice": "C",
+        "fp32 margin": 0.00875,
+        "level": "Adv",
+        "original choice": "C",
+        "question_id": "1_2_1_q0"
+      },
+      {
+        "bf16 choice": "A",
+        "bf16 margin": 0.25,
+        "fp32 choice": "A",
+        "fp32 margin": 0.63445,
+        "level": "Ele",
+        "original choice": "A",
+        "question_id": "1_2_1_q1"
+      },
+      {
+        "bf16 choice": "D",
+        "bf16 margin": 0.0625,
+        "fp32 choice": "D",
+        "fp32 margin": 0.15824,
+        "level": "Adv",
+        "original choice": "D",
+        "question_id": "1_2_2_q2"
+      },
+      {
+        "bf16 choice": "B",
+        "bf16 margin": 0.0625,
+        "fp32 choice": "A",
+        "fp32 margin": 0.00725,
+        "level": "Ele",
+        "original choice": "B",
+        "question_id": "1_2_3_q2"
+      },
+      {
+        "bf16 choice": "B",
+        "bf16 margin": 0.21875,
+        "fp32 choice": "B",
+        "fp32 margin": 0.13612,
+        "level": "Adv",
+        "original choice": "B",
+        "question_id": "1_2_4_q2"
+      },
+      {
+        "bf16 choice": "B",
+        "bf16 margin": 0.03125,
+        "fp32 choice": "B",
+        "fp32 margin": 0.03576,
+        "level": "Adv",
+        "original choice": "B",
+        "question_id": "1_2_5_q0"
+      },
+      {
+        "bf16 choice": "B",
+        "bf16 margin": 0.0625,
+        "fp32 choice": "B",
+        "fp32 margin": 0.03329,
+        "level": "Ele",
+        "original choice": "B",
+        "question_id": "1_2_5_q1"
+      },
+      {
+        "bf16 choice": "C",
+        "bf16 margin": 0.01465,
+        "fp32 choice": "B",
+        "fp32 margin": 0.05654,
+        "level": "Adv",
+        "original choice": "C",
+        "question_id": "1_10_3_q1"
+      },
+      {
+        "bf16 choice": "C",
+        "bf16 margin": 0.17773,
+        "fp32 choice": "C",
+        "fp32 margin": 0.35058,
+        "level": "Ele",
+        "original choice": "C",
+        "question_id": "1_10_6_q2"
+      },
+      {
+        "bf16 choice": "A",
+        "bf16 margin": 0.125,
+        "fp32 choice": "A",
+        "fp32 margin": 0.15335,
+        "level": "Adv",
+        "original choice": "A",
+        "question_id": "3_10_1_q2"
+      },
+      {
+        "bf16 choice": "C",
+        "bf16 margin": 0.0625,
+        "fp32 choice": "B",
+        "fp32 margin": 0.0181,
+        "level": "Ele",
+        "original choice": "C",
+        "question_id": "3_10_5_q1"
+      },
+      {
+        "bf16 choice": "C",
+        "bf16 margin": 0.34375,
+        "fp32 choice": "C",
+        "fp32 margin": 0.03388,
+        "level": "Ele",
+        "original choice": "C",
+        "question_id": "2_3_4_q0"
+      },
+      {
+        "bf16 choice": "C",
+        "bf16 margin": 0.25,
+        "fp32 choice": "A",
+        "fp32 margin": 0.01571,
+        "level": "Ele",
+        "original choice": "C",
+        "question_id": "1_3_4_q2"
+      },
+      {
+        "bf16 choice": "A",
+        "bf16 margin": 0.10156,
+        "fp32 choice": "A",
+        "fp32 margin": 0.07158,
+        "level": "Adv",
+        "original choice": "A",
+        "question_id": "1_3_5_q2"
+      },
+      {
+        "bf16 choice": "C",
+        "bf16 margin": 0.0625,
+        "fp32 choice": "C",
+        "fp32 margin": 0.00996,
+        "level": "Adv",
+        "original choice": "C",
+        "question_id": "2_5_2_q0"
+      },
+      {
+        "bf16 choice": "A",
+        "bf16 margin": 0.01562,
+        "fp32 choice": "A",
+        "fp32 margin": 0.0219,
+        "level": "Adv",
+        "original choice": "A",
+        "question_id": "3_5_1_q0"
+      },
+      {
+        "bf16 choice": "A",
+        "bf16 margin": 0.00342,
+        "fp32 choice": "C",
+        "fp32 margin": 0.02061,
+        "level": "Adv",
+        "original choice": "A",
+        "question_id": "3_7_1_q1"
+      },
+      {
+        "bf16 choice": "B",
+        "bf16 margin": 0.0332,
+        "fp32 choice": "A",
+        "fp32 margin": 0.07722,
+        "level": "Adv",
+        "original choice": "B",
+        "question_id": "3_7_5_q0"
+      },
+      {
+        "bf16 choice": "C",
+        "bf16 margin": 0.0625,
+        "fp32 choice": "C",
+        "fp32 margin": 0.11377,
+        "level": "Adv",
+        "original choice": "C",
+        "question_id": "1_1_2_q2"
+      },
+      {
+        "bf16 choice": "C",
+        "bf16 margin": 0.10938,
+        "fp32 choice": "C",
+        "fp32 margin": 0.12884,
+        "level": "Ele",
+        "original choice": "C",
+        "question_id": "1_1_6_q0"
+      },
+      {
+        "bf16 choice": "C",
+        "bf16 margin": 0.00781,
+        "fp32 choice": "A",
+        "fp32 margin": 0.03017,
+        "level": "Adv",
+        "original choice": "C",
+        "question_id": "2_2_3_q0"
+      },
+      {
+        "bf16 choice": "C",
+        "bf16 margin": 0.03125,
+        "fp32 choice": "C",
+        "fp32 margin": 0.04641,
+        "level": "Ele",
+        "original choice": "C",
+        "question_id": "2_2_4_q0"
+      },
+      {
+        "bf16 choice": "B",
+        "bf16 margin": 0.04883,
+        "fp32 choice": "B",
+        "fp32 margin": 0.07206,
+        "level": "Ele",
+        "original choice": "B",
+        "question_id": "2_10_1_q2"
+      },
+      {
+        "bf16 choice": "C",
+        "bf16 margin": 0.01562,
+        "fp32 choice": "B",
+        "fp32 margin": 0.01078,
+        "level": "Adv",
+        "original choice": "C",
+        "question_id": "2_9_5_q2"
+      },
+      {
+        "bf16 choice": "C",
+        "bf16 margin": 0.09375,
+        "fp32 choice": "C",
+        "fp32 margin": 0.07961,
+        "level": "Ele",
+        "original choice": "C",
+        "question_id": "2_7_2_q2"
+      },
+      {
+        "bf16 choice": "B",
+        "bf16 margin": 0.05469,
+        "fp32 choice": "B",
+        "fp32 margin": 0.01567,
+        "level": "Ele",
+        "original choice": "B",
+        "question_id": "3_8_1_q2"
+      },
+      {
+        "bf16 choice": "A",
+        "bf16 margin": 0.07812,
+        "fp32 choice": "A",
+        "fp32 margin": 0.06081,
+        "level": "Adv",
+        "original choice": "A",
+        "question_id": "1_6_2_q0"
+      },
+      {
+        "bf16 choice": "B",
+        "bf16 margin": 0.02344,
+        "fp32 choice": "B",
+        "fp32 margin": 0.00542,
+        "level": "Adv",
+        "original choice": "B",
+        "question_id": "1_6_4_q1"
+      },
+      {
+        "bf16 choice": "A",
+        "bf16 margin": 0.0,
+        "fp32 choice": "B",
+        "fp32 margin": 0.01546,
+        "level": "Adv",
+        "original choice": "A",
+        "question_id": "2_4_3_q2"
+      },
+      {
+        "bf16 choice": "B",
+        "bf16 margin": 0.04688,
+        "fp32 choice": "C",
+        "fp32 margin": 0.01951,
+        "level": "Ele",
+        "original choice": "B",
+        "question_id": "2_4_3_q2"
+      },
+      {
+        "bf16 choice": "A",
+        "bf16 margin": 0.16406,
+        "fp32 choice": "A",
+        "fp32 margin": 0.29774,
+        "level": "Adv",
+        "original choice": "A",
+        "question_id": "2_4_4_q0"
+      },
+      {
+        "bf16 choice": "C",
+        "bf16 margin": 0.01562,
+        "fp32 choice": "D",
+        "fp32 margin": 0.03532,
+        "level": "Ele",
+        "original choice": "C",
+        "question_id": "2_4_4_q0"
+      },
+      {
+        "bf16 choice": "A",
+        "bf16 margin": 0.03125,
+        "fp32 choice": "B",
+        "fp32 margin": 0.01979,
+        "level": "Adv",
+        "original choice": "A",
+        "question_id": "2_4_4_q2"
+      },
+      {
+        "bf16 choice": "C",
+        "bf16 margin": 0.0625,
+        "fp32 choice": "C",
+        "fp32 margin": 0.44743,
+        "level": "Ele",
+        "original choice": "C",
+        "question_id": "2_4_6_q0"
+      },
+      {
+        "bf16 choice": "D",
+        "bf16 margin": 0.0625,
+        "fp32 choice": "A",
+        "fp32 margin": 0.12189,
+        "level": "Ele",
+        "original choice": "D",
+        "question_id": "1_5_5_q0"
+      },
+      {
+        "bf16 choice": "A",
+        "bf16 margin": 0.03418,
+        "fp32 choice": "B",
+        "fp32 margin": 0.0728,
+        "level": "Adv",
+        "original choice": "A",
+        "question_id": "2_8_1_q0"
+      },
+      {
+        "bf16 choice": "B",
+        "bf16 margin": 0.0,
+        "fp32 choice": "B",
+        "fp32 margin": 0.04545,
+        "level": "Adv",
+        "original choice": "B",
+        "question_id": "2_8_6_q1"
+      },
+      {
+        "bf16 choice": "B",
+        "bf16 margin": 0.03125,
+        "fp32 choice": "D",
+        "fp32 margin": 0.1779,
+        "level": "Ele",
+        "original choice": "B",
+        "question_id": "2_8_6_q2"
+      }
+    ],
+    "effects": {
+      "from fp32 to bf16, original layers": {
+        "choices changed": 37,
+        "largest difference": 1.1148929595947266,
+        "largest margin of a changed choice": 0.4203777313232422,
+        "median difference": 0.035508036613464355,
+        "median margin": 0.4685262441635132,
+        "questions": 972
+      },
+      "original evaluation repeated": {
+        "choices changed": 46,
+        "largest difference": 0.953125,
+        "largest margin of a changed choice": 0.34375,
+        "median difference": 0.03125,
+        "median margin": 0.46484375,
+        "questions": 972
+      },
+      "replaced layers, bf16": {
+        "choices changed": 46,
+        "largest difference": 0.953125,
+        "largest margin of a changed choice": 0.34375,
+        "median difference": 0.03125,
+        "median margin": 0.46484375,
+        "questions": 972
+      },
+      "replaced layers, fp32": {
+        "choices changed": 0,
+        "largest difference": 0.0005931854248046875,
+        "largest margin of a changed choice": null,
+        "median difference": 4.693865776062012e-06,
+        "median margin": 0.4685262441635132,
+        "questions": 972
+      }
+    },
+    "scorings": {
+      "bf16, original": {
+        "accuracy": {
+          "Adv": 0.345679012345679,
+          "Ele": 0.35185185185185186
+        },
+        "between orders": {
+          "choices changed": 0,
+          "largest difference": 0.0,
+          "largest margin of a changed choice": null,
+          "median difference": 0.0,
+          "median margin": 0.46484375,
+          "questions": 972
+        },
+        "choices unlike the original": 0,
+        "largest margin, affected before": 0.34375,
+        "median margin, affected before": 0.0517578125,
+        "median margin, others": 0.494140625,
+        "of these, affected before": 0,
+        "ties": 7
+      },
+      "bf16, replaced": {
+        "accuracy": {
+          "Adv": 0.3395061728395062,
+          "Ele": 0.360082304526749
+        },
+        "between orders": {
+          "choices changed": 0,
+          "largest difference": 0.0,
+          "largest margin of a changed choice": null,
+          "median difference": 0.0,
+          "median margin": 0.46875,
+          "questions": 972
+        },
+        "choices unlike the original": 46,
+        "largest margin, affected before": 0.1875,
+        "median margin, affected before": 0.03125,
+        "median margin, others": 0.5,
+        "of these, affected before": 46,
+        "ties": 12
+      },
+      "fp32, original": {
+        "accuracy": {
+          "Adv": 0.345679012345679,
+          "Ele": 0.3724279835390947
+        },
+        "between orders": {
+          "choices changed": 0,
+          "largest difference": 0.0,
+          "largest margin of a changed choice": null,
+          "median difference": 0.0,
+          "median margin": 0.4685262441635132,
+          "questions": 972
+        },
+        "choices unlike the original": 37,
+        "largest margin, affected before": 0.6344547271728516,
+        "median margin, affected before": 0.05147336795926094,
+        "median margin, others": 0.49251067638397217,
+        "of these, affected before": 19,
+        "ties": 0
+      },
+      "fp32, replaced": {
+        "accuracy": {
+          "Adv": 0.345679012345679,
+          "Ele": 0.3724279835390947
+        },
+        "between orders": {
+          "choices changed": 0,
+          "largest difference": 0.0,
+          "largest margin of a changed choice": null,
+          "median difference": 0.0,
+          "median margin": 0.4685181975364685,
+          "questions": 972
+        },
+        "choices unlike the original": 37,
+        "largest margin, affected before": 0.6345057487487793,
+        "median margin, affected before": 0.05148077383637428,
+        "median margin, others": 0.4925047755241394,
+        "of these, affected before": 19,
+        "ties": 0
+      }
+    }
+  },
+  "order_check_passed": true,
+  "passed": true,
+  "status": "completed"
+}

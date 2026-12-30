@@ -1,0 +1,121 @@
+statistic and unit,model,dropped in the data,draws with dropped units
+"H1 total, cells",deberta-v3-large,0,0
+"H1 when_fixated, cells",deberta-v3-large,0,0
+"H2 share correlation, cells",deberta-v3-large,0,0
+"H2 shifts, comparisons",deberta-v3-large,0,0
+"H3 tested on Ele, cells",deberta-v3-large,0,0
+"H3 tested on Adv, cells",deberta-v3-large,0,0
+"spearman total, text_only, articles",deberta-v3-large,0,0
+"spearman total, matched, articles",deberta-v3-large,0,0
+"spearman total, unrelated, articles",deberta-v3-large,0,0
+"H1 total, matched minus text_only, articles",deberta-v3-large,0,0
+"H1 total, matched minus unrelated, articles",deberta-v3-large,0,0
+"spearman when_fixated, text_only, articles",deberta-v3-large,0,0
+"spearman when_fixated, matched, articles",deberta-v3-large,0,0
+"spearman when_fixated, unrelated, articles",deberta-v3-large,0,0
+"H1 when_fixated, matched minus text_only, articles",deberta-v3-large,0,0
+"H1 when_fixated, matched minus unrelated, articles",deberta-v3-large,0,0
+"H2 share correlation, text_only, articles",deberta-v3-large,0,0
+"H2 share correlation, matched, articles",deberta-v3-large,0,0
+"H2 share correlation, unrelated, articles",deberta-v3-large,0,0
+"H2 share correlation, length controlled, text_only, articles",deberta-v3-large,0,0
+"H2 share correlation, length controlled, matched, articles",deberta-v3-large,0,0
+"H2 share correlation, length controlled, unrelated, articles",deberta-v3-large,0,0
+"H2 share correlation, matched minus text_only, articles",deberta-v3-large,0,0
+"H2 share correlation, matched minus unrelated, articles",deberta-v3-large,0,0
+"H2 observed shift, articles",deberta-v3-large,0,0
+"H2 predicted shift, articles",deberta-v3-large,0,0
+"H2 observed shift positive, articles",deberta-v3-large,0,0
+"H2 predicted shift positive, articles",deberta-v3-large,0,0
+"H2 same direction, articles",deberta-v3-large,0,0
+"H2 shift error, articles",deberta-v3-large,0,0
+"H2 zero-shift error, articles",deberta-v3-large,0,0
+"H2 slope of observed on predicted shift, articles",deberta-v3-large,0,0
+"H2 shift correlation, articles",deberta-v3-large,0,0
+"H2 shift correlation, length controlled, articles",deberta-v3-large,0,0
+"H3 trained on Adv, tested on Ele, articles",deberta-v3-large,0,0
+"H3 trained on Ele, tested on Ele, articles",deberta-v3-large,0,0
+"H3 loss from transfer to Ele, articles",deberta-v3-large,0,0
+"H3 trained on Ele, tested on Adv, articles",deberta-v3-large,0,0
+"H3 trained on Adv, tested on Adv, articles",deberta-v3-large,0,0
+"H3 loss from transfer to Adv, articles",deberta-v3-large,0,0
+"H1 total, cells",modernbert-large,0,0
+"H1 when_fixated, cells",modernbert-large,0,0
+"H2 share correlation, cells",modernbert-large,0,0
+"H2 shifts, comparisons",modernbert-large,0,0
+"H3 tested on Ele, cells",modernbert-large,0,0
+"H3 tested on Adv, cells",modernbert-large,0,0
+"spearman total, text_only, articles",modernbert-large,0,0
+"spearman total, matched, articles",modernbert-large,0,0
+"spearman total, unrelated, articles",modernbert-large,0,0
+"H1 total, matched minus text_only, articles",modernbert-large,0,0
+"H1 total, matched minus unrelated, articles",modernbert-large,0,0
+"spearman when_fixated, text_only, articles",modernbert-large,0,0
+"spearman when_fixated, matched, articles",modernbert-large,0,0
+"spearman when_fixated, unrelated, articles",modernbert-large,0,0
+"H1 when_fixated, matched minus text_only, articles",modernbert-large,0,0
+"H1 when_fixated, matched minus unrelated, articles",modernbert-large,0,0
+"H2 share correlation, text_only, articles",modernbert-large,0,0
+"H2 share correlation, matched, articles",modernbert-large,0,0
+"H2 share correlation, unrelated, articles",modernbert-large,0,0
+"H2 share correlation, length controlled, text_only, articles",modernbert-large,0,0
+"H2 share correlation, length controlled, matched, articles",modernbert-large,0,0
+"H2 share correlation, length controlled, unrelated, articles",modernbert-large,0,0
+"H2 share correlation, matched minus text_only, articles",modernbert-large,0,0
+"H2 share correlation, matched minus unrelated, articles",modernbert-large,0,0
+"H2 observed shift, articles",modernbert-large,0,0
+"H2 predicted shift, articles",modernbert-large,0,0
+"H2 observed shift positive, articles",modernbert-large,0,0
+"H2 predicted shift positive, articles",modernbert-large,0,0
+"H2 same direction, articles",modernbert-large,0,0
+"H2 shift error, articles",modernbert-large,0,0
+"H2 zero-shift error, articles",modernbert-large,0,0
+"H2 slope of observed on predicted shift, articles",modernbert-large,0,0
+"H2 shift correlation, articles",modernbert-large,0,0
+"H2 shift correlation, length controlled, articles",modernbert-large,0,0
+"H3 trained on Adv, tested on Ele, articles",modernbert-large,0,0
+"H3 trained on Ele, tested on Ele, articles",modernbert-large,0,0
+"H3 loss from transfer to Ele, articles",modernbert-large,0,0
+"H3 trained on Ele, tested on Adv, articles",modernbert-large,0,0
+"H3 trained on Adv, tested on Adv, articles",modernbert-large,0,0
+"H3 loss from transfer to Adv, articles",modernbert-large,0,0
+"H1 total, cells",roberta-base,0,0
+"H1 when_fixated, cells",roberta-base,0,0
+"H2 share correlation, cells",roberta-base,0,0
+"H2 shifts, comparisons",roberta-base,0,0
+"H3 tested on Ele, cells",roberta-base,0,0
+"H3 tested on Adv, cells",roberta-base,0,0
+"spearman total, text_only, articles",roberta-base,0,0
+"spearman total, matched, articles",roberta-base,0,0
+"spearman total, unrelated, articles",roberta-base,0,0
+"H1 total, matched minus text_only, articles",roberta-base,0,0
+"H1 total, matched minus unrelated, articles",roberta-base,0,0
+"spearman when_fixated, text_only, articles",roberta-base,0,0
+"spearman when_fixated, matched, articles",roberta-base,0,0
+"spearman when_fixated, unrelated, articles",roberta-base,0,0
+"H1 when_fixated, matched minus text_only, articles",roberta-base,0,0
+"H1 when_fixated, matched minus unrelated, articles",roberta-base,0,0
+"H2 share correlation, text_only, articles",roberta-base,0,0
+"H2 share correlation, matched, articles",roberta-base,0,0
+"H2 share correlation, unrelated, articles",roberta-base,0,0
+"H2 share correlation, length controlled, text_only, articles",roberta-base,0,0
+"H2 share correlation, length controlled, matched, articles",roberta-base,0,0
+"H2 share correlation, length controlled, unrelated, articles",roberta-base,0,0
+"H2 share correlation, matched minus text_only, articles",roberta-base,0,0
+"H2 share correlation, matched minus unrelated, articles",roberta-base,0,0
+"H2 observed shift, articles",roberta-base,0,0
+"H2 predicted shift, articles",roberta-base,0,0
+"H2 observed shift positive, articles",roberta-base,0,0
+"H2 predicted shift positive, articles",roberta-base,0,0
+"H2 same direction, articles",roberta-base,0,0
+"H2 shift error, articles",roberta-base,0,0
+"H2 zero-shift error, articles",roberta-base,0,0
+"H2 slope of observed on predicted shift, articles",roberta-base,0,0
+"H2 shift correlation, articles",roberta-base,0,0
+"H2 shift correlation, length controlled, articles",roberta-base,0,0
+"H3 trained on Adv, tested on Ele, articles",roberta-base,0,0
+"H3 trained on Ele, tested on Ele, articles",roberta-base,0,0
+"H3 loss from transfer to Ele, articles",roberta-base,0,0
+"H3 trained on Ele, tested on Adv, articles",roberta-base,0,0
+"H3 trained on Adv, tested on Adv, articles",roberta-base,0,0
+"H3 loss from transfer to Adv, articles",roberta-base,0,0
